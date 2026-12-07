@@ -5,3 +5,5 @@
 
 ## Project-Specific Rules
 - Pour cette tâche, l'utilisateur souhaite limiter les modifications au tableau vertices lorsqu'il demande une correction de géométrie.
+
+- do not  worrie is just for debugging not for actual code 
